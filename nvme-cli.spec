@@ -15,6 +15,7 @@ BuildRequires:  pkgconfig(uuid)
 BuildRequires:  pkgconfig(zlib)
 BuildRequires:	pkgconfig(python)
 BuildRequires:	python
+BuildRequires:  swig
 BuildRequires:  python3dist(autopep8)
 BuildRequires:  python3dist(flake8)
 BuildRequires:  python3dist(isort)
