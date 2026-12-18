@@ -11,6 +11,7 @@ BuildRequires:  cmake
 BuildRequires:  meson
 BuildRequires:  pkgconfig(json-c)
 BuildRequires:  pkgconfig(libarchive)
+BuildRequires:  pkgconfig(libsystemd)
 BuildRequires:  pkgconfig(libnvme)
 BuildRequires:  pkgconfig(libkmod)
 BuildRequires:  pkgconfig(uuid)
