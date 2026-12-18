@@ -13,6 +13,8 @@ BuildRequires:  pkgconfig(json-c)
 BuildRequires:  pkgconfig(libnvme)
 BuildRequires:  pkgconfig(uuid)
 BuildRequires:  pkgconfig(zlib)
+BuildRequires:	pkgconfig(python)
+BuildRequires:	python
 BuildRequires:  python3dist(autopep8)
 BuildRequires:  python3dist(flake8)
 BuildRequires:  python3dist(isort)
